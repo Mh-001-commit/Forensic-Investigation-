@@ -1,0 +1,4 @@
+# Keep the tool reports and the exported evidence byte for byte on every system,
+# so that their hashes stay comparable.
+reports/** -text
+docs/*.pdf -text
