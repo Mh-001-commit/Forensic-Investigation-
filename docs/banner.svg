@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="The Washer Case: a digital forensics investigation with Autopsy and FTK">
+  <rect width="1200" height="300" rx="24" fill="#14202E"/>
+  <!-- The case in one picture: a payment card under the magnifier -->
+  <g transform="rotate(-8 150 150)">
+    <rect x="52" y="88" width="190" height="122" rx="12" fill="#2F4A66"/>
+    <rect x="52" y="106" width="190" height="24" fill="#0B131C"/>
+    <rect x="68" y="146" width="96" height="12" rx="3" fill="#8FA8C2"/>
+    <rect x="68" y="172" width="60" height="10" rx="3" fill="#56728F"/>
+  </g>
+  <g fill="none" stroke="#F2B134" stroke-linecap="round">
+    <circle cx="178" cy="152" r="50" stroke-width="9" fill="#F2B134" fill-opacity="0.12"/>
+    <path d="M215 189L252 226" stroke-width="15"/>
+  </g>
+  <text x="310" y="128" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="600" fill="#FFFFFF">The Washer Case</text>
+  <text x="312" y="178" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#C3D0DD">A digital forensics investigation, from disk image to report.</text>
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20">
+    <rect x="312" y="212" width="190" height="38" rx="19" fill="#24384E"/><text x="407" y="238" text-anchor="middle" fill="#FFFFFF">Autopsy 4.20.0</text>
+    <rect x="514" y="212" width="130" height="38" rx="19" fill="#24384E"/><text x="579" y="238" text-anchor="middle" fill="#FFFFFF">FTK 1.60</text>
+    <rect x="656" y="212" width="170" height="38" rx="19" fill="#24384E"/><text x="741" y="238" text-anchor="middle" fill="#FFFFFF">Windows XP</text>
+  </g>
+</svg>
