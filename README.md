@@ -104,4 +104,4 @@ reports/
 
 ---
 
-<p align="center"><sub>Supervised by Dr. Mohamed Sedky · The American University in Cairo · Summer 2023</sub></p>
+<p align="center"><sub>Submitted to Dr. Mohamed Sedky · The American University in Cairo · Summer 2023</sub></p>
